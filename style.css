@@ -17,3 +17,7 @@ a { color: var(--gold); }
           padding: 12px 22px; border-radius: 999px; }
 footer { margin-top: 56px; color: var(--muted); font-size: 14px; border-top:1px solid var(--line); padding-top: 18px; }
 ul { padding-left: 20px; }
+
+.store-badge{margin:1.25rem 0}
+.store-btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;background:var(--gold);color:#0F0E0C !important;text-decoration:none !important;font-weight:600;letter-spacing:.01em}
+.store-btn:hover{opacity:.9}
